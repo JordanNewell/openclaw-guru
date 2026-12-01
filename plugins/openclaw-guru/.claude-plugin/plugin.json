@@ -1,7 +1,7 @@
 {
   "name": "openclaw-guru",
   "displayName": "OpenClaw Guru",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Operational-depth OpenClaw expertise, battle-tested and version-tracked. Ships as a subagent (Claude Code, Cursor, Copilot, Gemini CLI) plus an OpenClaw-native skill so gateway bots can load the same knowledge.",
   "author": { "name": "Jordan Newell", "url": "https://jordannewell.com" },
   "homepage": "https://github.com/JordanNewell/openclaw-guru",

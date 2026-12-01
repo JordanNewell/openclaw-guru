@@ -14,7 +14,7 @@ anywhere — the entire payload is readable markdown.
 
 Every version claim carries a shelf life. This plugin's knowledge is re-verified against
 specific OpenClaw releases and tracked in the repository's CHANGELOG; the verified window
-is noted in the agent file itself. Current window: **v2026.11.7** (2026-11-23 review).
+is noted in the agent file itself. Current window: **v2026.11.13** (2026-12-01 review).
 
 Not affiliated with or endorsed by the OpenClaw project or the OpenClaw Foundation.
 
