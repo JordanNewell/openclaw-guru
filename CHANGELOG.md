@@ -8,6 +8,33 @@ Format per entry: verified window, sources reviewed, what changed in the knowled
 
 ---
 
+## v1.0.6 — 2026-12-01
+
+**Verified against:** release notes reviewed through stable **v2026.11.13** (2026-12-01).
+Full changelog markdown read for all six releases via upstream CHANGELOG/2026.11.8.md
+through CHANGELOG/2026.11.13.md (release scales: 210 / 10 / 7,671-claimed / 100 / 89 /
+511 PRs). freshness-watch issue #18 (opened 2026-11-30) is the trigger for this pass.
+
+**What changed in the knowledge:**
+- Freshness window bumped v2026.11.7 → **v2026.11.13**; six new Version-Milestones
+  entries (11.8–11.13). Four targeted section updates:
+- **Upgrade Runbook** gained step 7 — the pnpm-updater wedge class (11.4–11.6):
+  service points at the old pnpm store, `gateway restart` alone fails, recovery is
+  `gateway install --force` + `gateway restart`; doctor/status now print these
+  commands as of 11.12. Also noted: 11.12 blocks `openclaw update` as root against
+  a foreign service account.
+- **Tailscale Integration** gained an updates note — 11.12 keeps the live
+  Serve/Funnel route during update candidate validation (older releases needed
+  Tailscale torn down first).
+- **Memory System Mechanics** gained a Knowledge-plugin bullet (2026.11.10 opt-in
+  alternative provider, `plugins.slots.memory: "knowledge"`), including the
+  shadow-mode-recall caveat (keyword scoring sends the message + excerpts to the
+  Decision provider).
+- **Doctor section**: hang watch items (#178359/#190870-75/#187900) re-checked
+  across 11.8–11.13 — STILL unreleased; "don't wait indefinitely" rule stands.
+  Adjacent 11.8 fixes noted (tool-schema inspection race; restore advice reserved
+  for verified corruption).
+
 ## v1.0.4 — 2026-11-23
 
 **Verified against:** release notes reviewed through stable **v2026.11.7** (2026-11-23).
